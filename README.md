@@ -1,59 +1,49 @@
-# Newhuman.CO · Consolidation
+# Newhuman.CO · Panzer Korps
 
-**Minecraft Java 1.20.1** · **Forge 47.3.0** · **Java 17** · [简体中文](README.zh-CN.md)
+**Minecraft Java 1.20.1** · **Forge 47.3.0–47.x** · **Java 17** · [简体中文](README.zh-CN.md)
 
-[Download v2.0.0](https://github.com/TitusHelloworld/Newhuman-CO/releases/tag/v2.0.0) · [District guide](CONSOLIDATION.md) · [Walker controls](WALKERS.md)
+[Get version 3.0.0](https://github.com/TitusHelloworld/Newhuman-CO/releases/tag/v3.0.0) · [Vehicle manual](Guides/Field-Manual-EN.md) · [Survival guide](Guides/Survival-EN.md) · [Vehicle stats](Guides/Panzer-Korps-Stats.md)
 
-**What does it take to claim a world? Give us one worker.**
+![A Mammut-A releases a salvo from its twin rocket pods on a meadow at sunset](images/feuersturm.jpg)
 
-Place a single worker drone and follow it. It surveys the terrain, mines stone, and builds a converter. When the first factory opens, four pioneers leave in different directions to start again. Return to the coast later and you may find a road where you used to swim.
+**638 zombies were climbing the ridge.** In our staged field test, five crewed walkers and twelve Wulfs met them on a natural hillside. The counter reached zero. The hill was a little shorter.
 
-![Worker drones flying above a Newhuman.CO factory on the coast](images/factory.jpg)
+You can build the force that fought that battle. A single worker surveys the ground, cuts a quarry and lays down a factory. Roads link the growing districts to Regional HQ. Give the foundry a blueprint and watch the finished machine take its first steps out of the hall.
 
-## Choose your download
+## Start playing
 
-Get one file from the **Assets** section of the [v2.0.0 release](https://github.com/TitusHelloworld/Newhuman-CO/releases/tag/v2.0.0).
+Back up your world. Construction, excavation and live fire can permanently change terrain and damage buildings. **Use a copy for testing.**
 
-| Download | What you get |
+1. Install Minecraft Java 1.20.1 with Forge 47.3.0 or a later 47.x build and Java 17.
+2. Install **Xaero’s Minimap 25.0.0 or newer for Forge 1.20.1** on the client. Xaero’s World Map and shaders are optional.
+3. Quit Minecraft and remove older Newhuman jars from this profile. Choose **one** download. Install the same Newhuman version on the server if you play multiplayer.
+
+| Download from the [release](https://github.com/TitusHelloworld/Newhuman-CO/releases/tag/v3.0.0) | Installation |
 | --- | --- |
-| `newhuman-1.20.1-2.0.0.jar` | The mod for your own world. |
-| `Newhuman-2.0.0-Player-Kit.zip` | The same JAR, the world from the expansion film, an offline map of 36 sites, and bilingual guides. |
+| `newhuman-1.20.1-3.0.0.jar` | Place this single file in `mods`. English and Simplified Chinese are built in. |
+| `Newhuman-3.0.0-Player-Kit.zip` | Unzip somewhere outside the game. Read `START-HERE.txt` and install only the jar inside `mods/`. Includes the same mod, offline 3D dossier, guides, an optional Chinese language pack and North Quay test world. |
 
-The player kit already contains the mod. GitHub’s automatic **Source code** archives only contain this documentation repository.
+North Quay was built in 2.3.0. Extract a fresh copy of its separate world archive into `saves` for each run. For Survival, start in a new Overworld so you have fresh terrain to explore.
 
-## Start a colony
+## From the hangar to the ridge
 
-1. Close Minecraft. Move older Newhuman JARs out of your profile’s `mods` folder. If you chose the kit, extract it first. Put one copy of the JAR in `mods`.
-2. Start a fresh Creative world with commands enabled. Run `/give @s newhuman:drone_spawn_egg` and use the egg once in an open area.
-3. Near the first converter, run `/newhuman workers defensive` to limit worker targeting. **By default workers may attack animals, villagers, and Survival players.** Construction, mining, and live fire permanently change terrain. Back up worlds you care about.
-4. Press **J** to inspect a unit. Press **[** to open the command console, then **Tab** to switch between the squad and the factory. Check regional progress with `/newhuman consolidation`.
+![The Megafoundry assembling a launcher at night](images/assembly.jpg)
 
-Prefer to explore first? Extract the kit’s `Newhuman-Consolidation.zip` so the game can find `saves/Newhuman-Consolidation/level.dat`. Open the world and keep Creative flight on. In your browser, open `Field-Map.html` and select a location to copy its teleport command. Site **01** is the founder’s factory. Site **36** is the Regional HQ.
+- **Drive immediately.** Face open ground in Creative and press **F8**. Pick a vehicle, choose its parts and click **Deploy**. Right-click it empty-handed to board. Steer with **WASD**, switch views with **F5** and dismount with **Sneak**.
+- **Build the industry.** After Regional HQ connects to the road network, a stone power station converts surplus stone into electricity. The Megafoundry uses it for research and blueprints. Open the vehicle designer and check the 3D preview, weight, speed and mount limits before ordering a build.
+- **Choose your firepower.** A Gauss shot pierces a line of targets. The arc projector can strike a crowd. Feuersturm fires over cover or directly at the target. Damage to individual modules changes vehicle performance.
+- **Prepare the ground.** Park a Marder-P or Wisent-V, then hold **Sprint + right-click**. Release during the 1.25-second preview to cancel. Grading can remove every block type in the box, including storage, ore, other mods’ trees and your own machines. Server permissions still apply.
 
-## Three districts, one road network
+These are default controls. Change conflicting keys in the game’s Controls menu.
 
-Five factories establish a Zentrale. Each subsequent district begins with five new factories. Before the first regional team departs, you can choose its focus at a factory.
+## Operation Dominion
 
-| Command | What to look for |
-| --- | --- |
-| `/newhuman focus mine` | Two supermines and a walled Neuron Nexus with three bio-processors. |
-| `/newhuman focus air` | Three independent airfields housing up to nine Habicht gunships. |
-| `/newhuman focus armour` | Two war factories, two Zitadell fortresses, and six pilotable walker designs. |
+![Pip hovering by the player and the supply chest](images/pip.jpg)
 
-Workers bridge gaps, build lifts on steep routes, and mine underwater. The last road reaches the regional commander's office. You can let crews patrol the roads, take command of a squad, or pilot a vehicle yourself.
+A withdrawal order bears the signature of a scrapped machine. Choose **Accept orders** in Survival, then press **N** to locate the supply crate. Repair Pip’s drill with three iron ingots and two redstone dust. Before founding the base, hold the Field Log and sneak-right-click an ordinary chest, then do the same on exposed iron ore within 16 blocks of it. Watch where your worker carries the ore.
 
-| Panther outside the War Factory | Regional HQ |
-| :---: | :---: |
-| ![Four-legged Panther walker with its main gun mounted above the hull](images/panther.jpg) | ![Red glass office tower with an angled roof over the sea](images/headquarters.jpg) |
+Prefer to build freely? Choose **Play freely** or start in Creative. Open **N → Base settings** to revisit that choice.
 
-## Before you play
+## Distribution
 
-Tested in singleplayer with Forge 47.3.0. Shaders are optional. Dedicated servers, multiplayer synchronization, and migration from older saves are unverified. Large walkers can still stop in dense woods if the crew cannot find a safe landing.
-
-## Credits and license
-
-I wanted to watch a civilization develop in Minecraft ever since I was a kid. I designed and playtested Newhuman.CO with development help from ChatGPT and Codex. — **Titus**
-
-This repository contains public release information and guides. The original source code remains private. The [MIT + No Claude 1.0 notice](SOURCE-LICENSE.txt) applies only to that source code. It does not cover the compiled JAR, artwork, audio, or example world. The mod metadata says **All Rights Reserved**.
-
-*Newhuman.CO — Armed. Armoured. Automated.*
+The downloads contain the compiled mod and player materials. The [MIT + NO CLAUDE notice](SOURCE-LICENSE.txt) applies to the original source code only. Source code is separate from this release. The compiled mod is marked All Rights Reserved. Third-party mods and shaders are installed separately.
